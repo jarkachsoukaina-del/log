@@ -1,0 +1,27 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+
+
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.fr a{
+    text-decoration: none;
+    color: white;
+
+}
+.fr{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+}
+.d{
+    width: 100px;
+}
